@@ -22,5 +22,6 @@ ChatGPT plugin directory entries. Check each detail page for current availabilit
 - [ClickUp](https://chatgpt.com/plugins/clickup) — Run projects from ChatGPT.
 - [Linear](https://chatgpt.com/plugins/linear) — Plan and build products.
 - [Plaud](https://chatgpt.com/plugins/plaud) — Retrieve insights from recordings.
+- [WigNet](https://chatgpt.com/plugins/plugin_asdk_app_6af7996a1cdc819191a64f8ae853c96f) — Publish messages, pictures and reminders to a screen at home.
 
 [OpenAI GitHub plugin packages](openai-github-productivity-and-research.md) are listed separately from ChatGPT directory entries.
