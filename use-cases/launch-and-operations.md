@@ -12,6 +12,14 @@ These are **proposed** workflows, not prebuilt dots. Confirm app availability an
 - **Output:** A launch checklist, copy drafts, and links to draft assets.
 - **Human review:** Check claims, assets, and copy before anything is published or sent externally.
 
+## Did my dot forget to publish a draft? (Proposed)
+
+- **Access** (checked December 20, 2026) — ChatGPT on the web with an active dot, for example an eligible adult on Pro in a supported region. This check needs no plugin or new app connection.
+- **Trigger** — A launch post has no clear result after a topic change, or the draft targets the wrong audience.
+- **Workflow** — Open [Activity and the original task](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot). Look for a result or a pending sign-in, connection or approval. If the draft itself ignored a rule, try [Detextit’s exception check](https://www.detextit.com/resources/personal-agent-memory) privately. For example, if your brief puts one audience under embargo, ask “Which audiences can see this announcement today? Explain only. Don’t publish or change anything.” Compare the answer with the current brief, including an audience outside the embargo.
+- **Output** — Record the last confirmed step, what is still unknown and who can resolve it. A correct answer about the embargo doesn’t prove the post went live.
+- **Human review** — Keep the brief private. Check the destination before resuming. If the right post is already live for the right audience, record that evidence and stop, even if Activity has no result. If publication is uncertain, don’t retry. Confirm the audience and any required approvals before proceeding.
+
 ## Support trend report
 
 - **Apps:** Permitted [Slack](https://chatgpt.com/plugins/slack) or [Gmail](https://chatgpt.com/plugins/plugin_connector_1p_95d39881713c8191931482a62d6edff9) conversations and product docs in [Drive](https://chatgpt.com/plugins/plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7) or [Notion](https://chatgpt.com/plugins/notion).
