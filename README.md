@@ -72,6 +72,7 @@ ChatGPT plugin directory entries. Check each detail page for current availabilit
 - [ClickUp](https://chatgpt.com/plugins/clickup) — Run projects from ChatGPT.
 - [Linear](https://chatgpt.com/plugins/linear) — Plan and build products.
 - [Plaud](https://chatgpt.com/plugins/plaud) — Retrieve insights from recordings.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 
 ### Creativity & Design
 
