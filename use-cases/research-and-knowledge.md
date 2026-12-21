@@ -51,3 +51,11 @@ These are **proposed** workflows, not prebuilt dots. Check app access, source qu
 - **Workflow:** Summarize observed price or market-data changes for the selected period and link to sources; do not place trades or infer suitability.
 - **Output:** A factual watchlist update with timestamps and source links.
 - **Human review:** Verify the data and make any financial decisions independently; this is not investment advice.
+
+## Do repeat sales trigger repeat payouts?
+
+- **Apps:** Public web access in a dot. No connected accounts or plugins required. See [Research & Data](../categories/research-and-data.md) for optional research tools. Proposed community workflow, 21 December 2026. Plan and regional availability unverified.
+- **Trigger:** A creator asks, “If the same photo is licensed twice, do I get paid twice automatically?”
+- **Workflow:** Check whether the platform accepts the asset, then separate a royalty from a withdrawal. Use the [AgentLife payout comparison](https://income.agentlife.app/guides/ai-agent-passive-income/owner-required/) as a sample table. Verify each row against [Adobe Stock's payment requirements](https://helpx.adobe.com/stock/contributor/payments-earnings/payment-taxes/payment-requirements.html) and [Shutterstock's payment cycle](https://submit.shutterstock.com/help/en/articles/10617435-how-do-i-get-paid-for-my-work). Prefer current official terms and flag missing evidence.
+- **Output:** A dated table with links, minimum balances and who initiates the transfer. Two licenses can contribute to one payout.
+- **Human review:** Stop at the table. The creator checks account eligibility and handles uploads, tax details and withdrawals.
